@@ -1,0 +1,12 @@
+﻿namespace C48_API_Project_G01.DTOS.clinics
+{
+    public class ClinicDto
+    {
+        public int Id { get; set; }
+        public string Name { get; set; } = null!;
+        public string Specialty { get; set; } = null!;
+        public string Location { get; set; } = null!;
+        public string Phone { get; set; } = null!;
+        public bool IsActive { get; set; }
+    }
+}

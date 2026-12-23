@@ -1,0 +1,6 @@
+@C48_API_Project_G02_HostAddress = http://localhost:5041
+
+GET {{C48_API_Project_G02_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
