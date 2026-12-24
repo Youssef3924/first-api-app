@@ -11,7 +11,7 @@ namespace C48_API_Project_G02
 {
     public class Program
     {
-        public static void Main(string[] args)
+        public static async Task Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
 
@@ -32,10 +32,11 @@ namespace C48_API_Project_G02
                 config.AddProfile(new MappingProfile());
             });
             builder.Services.AddScoped<IClinicService, ClinicService>();
+            builder.Services.AddScoped<IDoctorService, DoctorService>();
             #endregion
 
             var app = builder.Build();
-            app.MigrateAndSeedAsync();
+            await app.MigrateAndSeedAsync();
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
